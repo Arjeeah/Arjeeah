@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "login": "Arjeeah",
+  "type": "comic",
+  "hero": "own",
+  "own": {
+    "name": "Dark Mode",
+    "ar": "الوضع الليلي",
+    "role": "Hunts bugs at night",
+    "line": "Light attracts bugs.",
+    "by": "Arjeeah",
+    "layers": []
+  },
+  "palette": "noir",
+  "colors": {},
+  "lang": "en",
+  "motion": "full",
+  "name": "Arjeeah",
+  "tagline": "",
+  "emblem": "{A}",
+  "skills": [
+    {
+      "name": "TypeScript",
+      "share": 53
+    },
+    {
+      "name": "PHP",
+      "share": 15
+    },
+    {
+      "name": "Dart",
+      "share": 14
+    },
+    {
+      "name": "HTML",
+      "share": 6
+    },
+    {
+      "name": "Vue",
+      "share": 4
+    },
+    {
+      "name": "Blade",
+      "share": 4
+    }
+  ],
+  "look": {
+    "who": "shadow",
+    "skin": "#f3cda6",
+    "headsize": "100",
+    "headwide": "100",
+    "tilt": "0",
+    "shoulders": "100",
+    "face": "oval",
+    "jaw": "0",
+    "chin": "0",
+    "ears": "normal",
+    "earsize": "100",
+    "nose": "line",
+    "nosesize": "100",
+    "nosey": "0",
+    "marks": "none",
+    "eyes": "blaze",
+    "eye": "#5a4a44",
+    "eyesize": "100",
+    "eyegap": "0",
+    "eyey": "0",
+    "eyetilt": "0",
+    "lashes": "none",
+    "brows": "normal",
+    "browy": "0",
+    "browtilt": "0",
+    "browfat": "100",
+    "glasses": "none",
+    "mouth": "calm",
+    "mouthw": "100",
+    "mouthy": "0",
+    "beard": "none",
+    "mask": "wrap",
+    "hair": "none",
+    "back": "own",
+    "hairc": "#3b2117",
+    "tips": "#3b2117",
+    "hairsize": "100",
+    "hat": "hood",
+    "hatc": "#23252e",
+    "outfit": "hero",
+    "suit": "#191a20",
+    "armor": "#434754",
+    "metal": "#8d93a6",
+    "pattern": "plain",
+    "neck": "flow",
+    "cloth": "#cf2230",
+    "badge": "light",
+    "arms": "crossed",
+    "hands": "gauntlets",
+    "hold": "none",
+    "behind": "year",
+    "sign": "braces",
+    "glow": "#ffb52e",
+    "effect": "none",
+    "friend": "none",
+    "friendc": "#e8b46a",
+    "light": "both",
+    "lighta": "#ff4a3d",
+    "lightb": "#ffc53d",
+    "line": "100"
+  },
+  "panels": [
+    {
+      "id": "cover",
+      "kind": "cover",
+      "scene": "rain"
+    },
+    {
+      "id": "story",
+      "kind": "story"
+    },
+    {
+      "id": "powers",
+      "kind": "powers"
+    },
+    {
+      "id": "gear",
+      "kind": "gear",
+      "tools": [
+        "typescript",
+        "react",
+        "nodedotjs",
+        "laravel",
+        "flutter",
+        "docker",
+        "postgresql",
+        "git"
+      ]
+    },
+    {
+      "id": "year",
+      "kind": "year"
+    },
+    {
+      "id": "score",
+      "kind": "score"
+    },
+    {
+      "id": "links",
+      "kind": "links",
+      "links": [
+        {
+          "icon": "github",
+          "label": "GitHub",
+          "url": "https://github.com/Arjeeah"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro"
+    }
+  ]
+}
